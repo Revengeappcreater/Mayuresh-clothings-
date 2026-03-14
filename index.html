@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayuresh Clothing | Premium Style</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+        .navbar-brand { font-weight: 700; color: #d63384 !important; }
+        .hero-section { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); 
+                        height: 300px; background-size: cover; background-position: center; 
+                        display: flex; align-items: center; justify-content: center; color: white; border-radius: 0 0 20px 20px; }
+        .product-card { border: none; border-radius: 15px; transition: 0.3s; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .product-card:hover { transform: translateY(-10px); }
+        .btn-buy { background-color: #d63384; color: white; border-radius: 50px; font-weight: bold; }
+        .category-badge { font-size: 0.8rem; background: #e9ecef; padding: 5px 10px; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">MAYURESH CLOTHING</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="hero-section text-center">
+        <div>
+            <h1 class="fw-bold">New Summer Collection</h1>
+            <p>स्टाईल अशी जी तुमची ओळख बनेल!</p>
+            <a href="#shop" class="btn btn-light rounded-pill px-4 shadow">Explore Now</a>
+        </div>
+    </div>
+
+    <div class="container mt-5" id="shop">
+        <h3 class="fw-bold mb-4">Latest Arrivals</h3>
+        <div class="row">
+            
+            <div class="col-6 col-md-3">
+                <div class="card product-card">
+                    <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=500&q=60" class="card-img-top p-2 rounded-4" alt="T-Shirt">
+                    <div class="card-body text-center">
+                        <span class="category-badge">Men's Wear</span>
+                        <h6 class="card-title mt-2 fw-bold">Premium T-Shirt</h6>
+                        <p class="text-danger fw-bold">₹499</p>
+                        <button class="btn btn-buy btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="card product-card">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=500&q=60" class="card-img-top p-2 rounded-4" alt="Jacket">
+                    <div class="card-body text-center">
+                        <span class="category-badge">Winter Wear</span>
+                        <h6 class="card-title mt-2 fw-bold">Stylish Jacket</h6>
+                        <p class="text-danger fw-bold">₹1,299</p>
+                        <button class="btn btn-buy btn-sm w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="fixed-bottom bg-white border-top d-flex justify-content-around py-2 d-md-none shadow-lg">
+        <a href="#" class="text-dark text-decoration-none text-center small"><span>🏠</span><br>Home</a>
+        <a href="#" class="text-dark text-decoration-none text-center small"><span>🛒</span><br>Cart</a>
+        <a href="#" class="text-dark text-decoration-none text-center small"><span>👤</span><br>Profile</a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
